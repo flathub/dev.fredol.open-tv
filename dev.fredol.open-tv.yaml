@@ -21,6 +21,7 @@ finish-args:
   - --env=XCURSOR_PATH=/run/host/user-share/icons:/run/host/share/icons
   - --env=WEBKIT_DISABLE_DMABUF_RENDERER=1
   - --talk-name=org.gnome.SessionManager
+  - --own-name=org.mpris.MediaPlayer2.mpv.*
 
 modules:
   - name: opentv
